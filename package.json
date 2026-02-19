@@ -10,7 +10,8 @@
   },
   "dependencies": {
     "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+    "react-dom": "^18.2.0",
+    "show-dates": "file:../show-dates"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.1",

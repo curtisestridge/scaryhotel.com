@@ -1,0 +1,23 @@
+.footer {
+  padding: 2rem 1.5rem 3rem;
+  background: var(--color-black);
+}
+
+.links {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.links a {
+  font-style: italic;
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+  color: var(--color-white);
+  opacity: 0.6;
+}
+
+.links a:hover {
+  opacity: 1;
+}

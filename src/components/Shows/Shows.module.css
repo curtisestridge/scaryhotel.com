@@ -1,0 +1,10 @@
+.showsWrapper {
+  --show-dates-font-family: 'Instrument Serif', Georgia, serif;
+  --show-dates-font-style: italic;
+  --show-dates-color: #fff;
+  --show-dates-dot-color: #fff;
+  --show-dates-city-color: #fff;
+  --show-dates-city-opacity: 0.6;
+  color: #fff;
+  background: var(--color-black);
+}
